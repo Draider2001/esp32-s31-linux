@@ -14,13 +14,7 @@ Each board has its own build. Look for your board in this table:
 <!-- boards: "scripts/matrix.sh readme" writes this table -->
 | Board | Build | Linux is on | Log in over |
 | --- | --- | --- | --- |
-| ESP32-S31-Function-CoreBoard-1 | `coreboard1` | USB stick | UART |
-| ESP32-S31-WROOM modules | `esp32s31-SIZE` | flash | UART |
-| Unexpected Maker FeatherS31[D] | `feathers31d` | flash | USB |
-| ESP32-S31-Korvo-1 | `korvo1` | microSD card | UART, LCD |
-| Waveshare ESP32-S31-Touch-LCD-4.3C | `waveshare-lcd43c` | microSD card | UART, LCD |
-| Waveshare ESP32-S31-Zero | `waveshare-zero-SIZE` | flash | USB |
-| WeAct Studio ESP32-S31-A | `weact-s31a` | microSD card | USB |
+| Waveshare ESP32-S31-Touch-LCD-4.3C | `waveshare-lcd43c` | flash | UART, LCD |
 <!-- boards end -->
 
 SIZE is the flash of your module: `n16` for 16 MB, `n32` for 32 MB. Linux finds

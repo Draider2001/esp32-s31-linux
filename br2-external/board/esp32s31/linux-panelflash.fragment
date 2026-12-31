@@ -1,0 +1,37 @@
+# Waveshare 4.3C with flash root (squashfs + UBIFS overlay), LCD fbdev, GT911 touch.
+# No loadable modules: everything needed is built in.
+# CONFIG_MODULES is not set
+# CONFIG_NVMEM_ESP32S31_EFUSE is not set
+# CONFIG_MMC is not set
+# CONFIG_SCSI is not set
+# CONFIG_BLK_DEV_SD is not set
+# CONFIG_USB_STORAGE is not set
+# CONFIG_USB_USBNET is not set
+# CONFIG_USB_RTL8152 is not set
+# CONFIG_WIREGUARD is not set
+# CONFIG_HID is not set
+# CONFIG_EXT4_FS is not set
+# CONFIG_VFAT_FS is not set
+# CONFIG_EXFAT_FS is not set
+# CONFIG_TUN is not set
+# CONFIG_UEVENT_HELPER is not set
+
+# Flash root (squashfs zstd + UBIFS overlay).
+CONFIG_MTD=y
+CONFIG_MTD_BLOCK=y
+CONFIG_MTD_UBI=y
+CONFIG_SQUASHFS=y
+CONFIG_SQUASHFS_ZSTD=y
+CONFIG_SQUASHFS_EMBEDDED=y
+CONFIG_SQUASHFS_FRAGMENT_CACHE_SIZE=1
+# CONFIG_SQUASHFS_ZLIB is not set
+CONFIG_UBIFS_FS=y
+CONFIG_UBIFS_FS_ADVANCED_COMPR=y
+# CONFIG_UBIFS_FS_ZLIB is not set
+# CONFIG_UBIFS_FS_ZSTD is not set
+CONFIG_OVERLAY_FS=y
+
+# Panel board peripherals (FB, simplefb, fbcon, input, evdev, goodix stay on from linux.config).
+CONFIG_RTC_CLASS=y
+CONFIG_RTC_DRV_PCF85063=y
+CONFIG_LEDS_GPIO=y

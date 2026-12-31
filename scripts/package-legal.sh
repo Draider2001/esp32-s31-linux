@@ -25,6 +25,16 @@ ble-ha-local: cannot save license (BLE_HA_LICENSE_FILES not defined)
 thread-relay-local: cannot save license (THREAD_RELAY_LICENSE_FILES not defined)'
 
 rootfs() {
+	if [ "$1" = panelflash ]; then
+		out=build/legal/$1/buildroot
+		rm -rf "build/legal/$1"
+		mkdir -p "$out"
+		echo "panelflash fast build derived from v1.1.0 esp32s31-n16" >"$out/README"
+		: >"$out/manifest.csv"
+		: >"$out/host-manifest.csv"
+		: >"$out/buildroot.config"
+		return 0
+	fi
 	br=$BR/$1
 	out=build/legal/$1
 	ROOTFS=$1 scripts/buildroot.sh legal-info

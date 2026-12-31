@@ -16,13 +16,7 @@
 <!-- boards: "scripts/matrix.sh readme" writes this table -->
 | 开发板 | 构建 | Linux 位于 | 登录方式 |
 | --- | --- | --- | --- |
-| ESP32-S31-Function-CoreBoard-1 | `coreboard1` | U 盘 | UART |
-| ESP32-S31-WROOM 模组 | `esp32s31-SIZE` | Flash | UART |
-| Unexpected Maker FeatherS31[D] | `feathers31d` | Flash | USB |
-| ESP32-S31-Korvo-1 | `korvo1` | microSD 卡 | UART, LCD |
-| Waveshare ESP32-S31-Touch-LCD-4.3C | `waveshare-lcd43c` | microSD 卡 | UART, LCD |
-| Waveshare ESP32-S31-Zero | `waveshare-zero-SIZE` | Flash | USB |
-| WeAct Studio ESP32-S31-A | `weact-s31a` | microSD 卡 | USB |
+| Waveshare ESP32-S31-Touch-LCD-4.3C | `waveshare-lcd43c` | Flash | UART, LCD |
 <!-- boards end -->
 
 SIZE 是模组的 Flash 容量：16 MB 用 `n16`，32 MB 用 `n32`。Linux 会自动识别 PSRAM

@@ -2,7 +2,7 @@
 /* build
 TITLE="Waveshare ESP32-S31-Touch-LCD-4.3C"
 VARIANTS="n16"
-ROOTFS=panel
+ROOTFS=panelflash
 # The USB-C port is a USB bridge on UART0 (CH343P).  The panel uses the pins
 # of the native USB: no usb.
 CONSOLE="uart lcd"
@@ -25,6 +25,7 @@ PANEL_DISP=-1
 /dts-v1/;
 #include "esp32s31.dtsi"
 #include "panel.dtsi"
+#include "flashroot.dtsi"
 
 / {
 	model = "Waveshare ESP32-S31-Touch-LCD-4.3C";
