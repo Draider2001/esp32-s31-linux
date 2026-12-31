@@ -2,7 +2,7 @@ SHELL := /bin/bash
 
 # The build: a board of boards/*.dts, with its memory size if it has more
 # than one.  esp32s31 is the module alone.  See help and make boards.
-BOARD ?= esp32s31-n16
+BOARD ?= waveshare-lcd43c
 BOARDS := $(shell scripts/matrix.sh list)
 ifeq ($(filter $(BOARD),$(BOARDS)),)
 $(error BOARD must be one of $(BOARDS), not "$(BOARD)")
